@@ -1,0 +1,559 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+@font-face {
+    font-family: futura;
+    src: url(./Futura-Bold.ttf);
+}
+*::selection {
+    color: white;
+    background-color: #000;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+body {
+    background-color: #f7f7f7;
+}
+
+/* Yeh add karo */
+h1, h2, h3, h4, h5, p, a, span {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+/* nav starts here */
+nav {
+    height: 100px;
+    width: 100%;
+    padding: 1vw 1.5vw;
+    /* background-color: #000; */
+
+    position: fixed;
+    z-index: 99;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.nav-left {
+    /* background-color: red; */
+    height: 82px;
+    /* overflow: hidden; */
+}
+.nav-left svg:nth-child(2) {
+    /* transform: none !important;  */
+    margin-top: 1vw;
+    opacity: 0;
+}
+.nav-left svg {
+    display: block;
+}
+.nav-right-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-right {
+    display: flex;
+    align-items:center;
+    justify-content: flex-end;
+    gap: 4vw;
+    margin-right: 1.6vw;
+}
+.icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4vw;
+
+    height: 2.5vw;
+    width: 9vw;
+    border-radius: 50px;
+    background-color: #f7f7f7;
+}
+.nav-right a {
+    text-decoration: none;
+    color: #000;
+    font-size: 1vw;
+    font-weight: 500;
+}
+.icons a {
+    text-decoration: none;
+    color: #000;
+}
+/* nav starts here */
+
+/* page1 starts here */
+.pg1 {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    /* background-color: burlywood; */
+    padding: 0 1vw;
+    padding-top: 20vh;
+}
+.pg1 h1 {
+    font-size: 15vw;
+    font-weight: 900;
+    line-height: 0.8;
+    letter-spacing: -10px;
+    font-family: futura;
+}
+.pg1 h1 span {
+    display: inline-block;
+}
+.video-container {
+    width: 100%;
+    height: 100vh;
+    margin-top: 2vw;
+    background-color: gray;
+}
+.video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.video-container .inner-curser {
+    position: fixed;
+    /* pointer-events: none; */
+
+    height: 5.5vw;
+    width: 5.5vw;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 1.3vw;
+    font-family: futura;
+    text-transform: uppercase;
+
+    background-color: black;
+    color: white;
+
+    opacity: 0;
+    scale: 0;
+    transform: translate(-50%, -50%);
+}
+/* page1 ends here */
+
+/* page2 starts here */
+.pg2 {
+    width: 100%;
+    /* background-color: red; */
+}
+.pg2 .txt-content {
+    padding: 8vw 0;
+    text-align: center;
+}
+.pg2 .txt-content h2 {
+    font-size: 4vw;
+    font-weight: 800;
+    line-height: 1;
+}
+.pg2 .txt-content p {
+    font-size: 1.2vw;
+    margin-top: 1.5vw;
+}
+/* page2 ends here */
+
+/* page3 starts here */
+.pg3 {
+    width: 100%;
+    min-height: 100vh;
+    /* background-color: aqua; */
+    padding: 1vw;
+}
+.pg-sm-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1vw;
+
+    border-bottom: 1px solid black;
+    margin-bottom: .9vw;
+}
+.pg3 .card-container {
+    width: 100%;
+    height: 100vh;
+    /* background-color: rgb(127, 187, 255); */
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    /* position: relative; */
+}
+.pg3 .card {
+    width: 32.5%;
+    height: 100%;
+    /* background-color: rgb(58, 82, 82); */
+    overflow: hidden;
+    
+    position: relative;
+}
+.pg3 .card img {
+    width: 100%;
+    height: 130%;
+    object-fit: cover;
+
+    position: absolute;
+    top: -15%;    /* ← add karo taake image center rahe */
+    left: 0;
+}
+
+/* page3 ends here */
+
+
+/* page4 starts here */
+.pg4 {
+    width: 100%;
+    min-height: 100vh;
+    /* background-color: rgb(97, 199, 14);   */
+    padding: 6vw 1vw; 
+
+    
+}
+.pg4-txt-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    padding: 0 2vw;
+    margin-bottom: 5vw;
+}
+
+.pg4 .pg4-left {
+    width: 55%;
+}
+.pg4 .pg4-left h2 {
+    font-size: 4.5vw;
+    line-height: 1;
+    text-transform: uppercase;
+    font-family: futura;
+}
+.pg4 .pg4-right {
+    width: 25%;
+    margin-right: 5vw;
+}
+.pg4 .pg4-right p {
+    font-size: 1.3vw;
+    line-height: 1.5;
+}
+.pg4-product-container{
+    width: 90%;
+    /* background-color: aquamarine; */
+
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5vw;
+}
+.pg4-product-container .product{
+    width: 45%;
+    height: 80vh;
+    /* background-color: antiquewhite; */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    
+}
+.product img {
+    width: 80%;
+    height: 80%;
+    object-fit: cover;
+}
+#product13 img {
+    width: 50%;
+}
+.pg4-product-container .product a {
+    text-decoration: none;
+    text-align: center;
+}
+.pg4-product-container .product h5 {
+    color: rgb(0, 0, 0);
+    font-weight: 400;
+
+
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+/* page4 ends here */
+
+
+/* page5 ends here */
+.pg5 {
+    width: 100%;
+    min-height: 70vh;
+    padding: 6vw 2vw;
+    /* background-color: aqua; */
+}
+.pg5-mainheading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.pg5-mainheading h2 {
+    font-size: 5vw;
+    font-family: "futura";
+    text-transform: uppercase;
+    line-height: 1;
+}
+.pg5-mainheading button {
+    background-color: #000;
+    color: #d3cdcd;
+    padding: 1.3vw 4.5vw;
+    border-radius: 50px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+
+    text-transform: uppercase;
+    font-size: 1vw;
+    font-weight: 700;
+
+    margin: 4vw 0 2vw 0;
+}
+.pg5-mainheading p {
+    font-weight: 400;
+}
+/* page5 ends here */
+
+
+/* page6 starts here */
+.pg6 {
+    width: 100%;
+    min-height: 100vh;
+    /* background-color: aqua; */
+    padding: 4vw 2vw;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.pg6-txt {
+    width: 25%;
+    height: 110vh;
+    display: flex;
+    flex-direction: column;
+    /* background-color: red; */
+    gap: 1.1vw;
+}
+.pg6 h3 {
+    font-size: 2vw;
+    font-family: futura;
+}
+.pg6-txt p {
+    font-size: 1.3vw;
+}
+
+
+.pg6 .pg6-frame {
+    width: 70%;
+    /* width: fit-content; */
+    height: 110vh;
+    /* background-color: rebeccapurple; */
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 2vw;
+}
+
+.pg6 .pg6-frame1 {
+    width: 45%;
+    height: 100%;
+    /* background-color: wheat; */
+    overflow: hidden;
+    position: relative;
+}
+.pg6 .pg6-frame2 {
+    width: 45%;
+    height: 100%;
+    /* background-color: wheat; */
+    overflow: hidden;
+    position: relative;
+}
+.pg6 .pg6-frame1 img, .pg6 .pg6-frame2 img {
+    width: 100%;
+    height: 120%;
+    object-fit: cover;
+    /* scale: 1.1; */
+
+    position: absolute;
+    top: -6%;
+    left: 0;
+}
+/* page6 ends here */
+
+
+/* footer starts here */
+footer {
+    width: 100%;
+    min-height: 100vh;
+    /* background-color: rgb(148, 132, 112); */
+
+    padding: 4vw 3vw;
+    margin-bottom: 10vw;
+}
+.footer-mainheading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid gray;
+}
+.footer-mainheading h2 {
+    font-family: futura;
+    font-size: 3vw;
+    text-transform: uppercase;
+}
+
+.footer-information > * {
+    display: inline-block;
+}
+.footer-information {
+    margin-top: 10vw;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.footer-information ul {
+    list-style: none;
+}
+.footer-information ul li {
+    text-transform: capitalize;
+    font-size: 1vw;
+    font-weight: 400;
+    line-height: 1.5;
+}
+.footer-information ul:nth-child(3) {
+    text-align: end;
+}
+
+
+.footer-logo {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.footer-terms {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 4vw;
+}
+.footer-terms h5 {
+    color: gray;
+    font-weight: 400;
+    font-size: 1vw;
+}
+
+
+.footer-decription {
+    padding: 4vw 0 0 0;
+    width: 70%;
+    margin: 0 auto;
+    text-align: center;
+}
+.footer-decription p {
+    font-size: 1.01vw;
+    font-weight: 450;
+}
+/* footer ends here */
+
+
+@media (max-width: 576px) {
+
+    .pg1 h1 {
+    font-size: 14vw;
+    letter-spacing: 1px;
+    }
+    .pg2 .txt-content h2 {
+    font-size: 7vw;
+    }
+    .pg2 .txt-content {
+        padding-left: 1vw;
+        padding-right: 1vw;
+    }
+    .pg2 .txt-content p {
+        font-size: 2.5vw;
+    }
+    .pg-sm-heading p{
+        font-size: 2vw;
+    }
+    .video-container {
+    width: 100%;
+    height: 50vh;
+    margin-top: 4vw;
+    /* background-color: gray; */
+    }
+    .video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    }
+    .video-container .inner-curser {
+    position: absolute;
+    top: 45%;
+    left: 45%;
+    transform: translate(-50% -50%);
+
+    height: 12vw;
+    width: 12vw;
+
+    font-size: 2vw;
+
+    opacity: 1;
+    scale: 1;
+    }
+
+    
+    .pg3 .card-container {
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        /* background-color: rgb(146, 17, 17); */
+    }
+    .pg3 .card {
+        width: 100%;
+        height: 100vh;
+        margin-bottom: 4vw;
+    }    
+    .pg3 .card img {
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+
+    }
+    .card-container .dets {
+        height: 38px;
+    }
+}
+
+.spacer {
+    width: 100%;
+    height: 50vh;
+    background-color: #000;
+}
